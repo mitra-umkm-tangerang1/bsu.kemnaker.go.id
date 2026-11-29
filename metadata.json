@@ -1,0 +1,6 @@
+{
+  "name": "Bantuan Subsidi Upah (BSU) 2026 - Kemnaker RI",
+  "description": "Portal informasi resmi Bantuan Subsidi Upah (BSU) 2026 Kementerian Ketenagakerjaan Republik Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
